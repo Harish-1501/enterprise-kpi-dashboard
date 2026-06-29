@@ -1,0 +1,46 @@
+data:
+  output_path: "data/sample/"
+  n_tickets: 50000
+  n_agents: 120
+  n_teams: 8
+  date_range_years: 2
+  random_state: 42
+
+sla_rules:
+  P1_critical:
+    response_minutes: 15
+    resolution_hours: 4
+  P2_high:
+    response_minutes: 60
+    resolution_hours: 8
+  P3_medium:
+    response_minutes: 240
+    resolution_hours: 24
+  P4_low:
+    response_minutes: 480
+    resolution_hours: 72
+
+kpi_targets:
+  sla_compliance_rate: 0.95
+  first_call_resolution_rate: 0.75
+  avg_csat_score: 4.2
+  max_backlog_tickets: 150
+  weekly_hours_saved_target: 5
+
+teams:
+  - name: "Infrastructure"
+    capacity: 20
+  - name: "Application Support"
+    capacity: 25
+  - name: "Service Desk"
+    capacity: 30
+  - name: "Network Operations"
+    capacity: 15
+  - name: "Security"
+    capacity: 10
+  - name: "Database"
+    capacity: 12
+  - name: "Cloud Ops"
+    capacity: 8
+  - name: "End User Computing"
+    capacity: 18

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.env
+.venv
+venv/
+*.pbix
+*.xlsx
+*.xls
+data/sample/*.csv
+!data/sample/README.md
+reports/figures/*.png
+reports/figures/*.jpg
+!reports/figures/.gitkeep
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.swp
